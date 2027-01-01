@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: customer_sales
+    description: "Total orders and sales for each customer"
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
