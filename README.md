@@ -1,15 +1,13 @@
-Welcome to your new dbt project!
+# Sales ELT Pipeline
 
-### Using the starter project
+An ELT practice project using Snowflake and dbt with sample data.
 
-Try running the following commands:
-- dbt run
-- dbt test
+## Flow
+CSV files → Snowflake stage → COPY INTO → raw tables → staging views → customer_sales mart
 
+## Models
+- stg_customers, stg_orders: staging views
+- customer_sales: total orders and sales per customer
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## Run
+dbt build
