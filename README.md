@@ -11,3 +11,6 @@ CSV files → Snowflake stage → COPY INTO → raw tables → staging views →
 
 ## Run
 dbt build
+
+## Lineage
+![Lineage graph](images/lineage.png)
